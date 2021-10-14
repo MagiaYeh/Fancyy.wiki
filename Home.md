@@ -1,6 +1,6 @@
 Welcome to the Fancyy wiki!
 
-##Introduction
+## Introduction
 
 This is our agile project , our group is (no. 15)
 *Ye Fang
